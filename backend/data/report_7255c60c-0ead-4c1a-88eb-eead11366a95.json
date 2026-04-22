@@ -1,0 +1,953 @@
+{
+    "id": "7255c60c-0ead-4c1a-88eb-eead11366a95",
+    "status": "submitted",
+    "form1_holdings": [
+        {
+            "isin": "INE079A01024",
+            "symbol": "AMBUJACEM",
+            "security": "AMBUJA CEMENTS LTD",
+            "market_cap": "Large Cap",
+            "sector": "Construction Materials",
+            "holding": 7.3,
+            "holding_ex_sip": 7.3,
+            "holding_ex_all": 7.6
+        },
+        {
+            "isin": "INE955V01021",
+            "symbol": "ARVINDFASN",
+            "security": "ARVIND FASHIONS LTD",
+            "market_cap": "Small Cap",
+            "sector": "Consumer Services",
+            "holding": 5.4,
+            "holding_ex_sip": 5.4,
+            "holding_ex_all": 5.7
+        },
+        {
+            "isin": "INE006I01046",
+            "symbol": "ASTRAL",
+            "security": "ASTRAL LTD",
+            "market_cap": "Mid Cap",
+            "sector": "Capital Goods",
+            "holding": 5.4,
+            "holding_ex_sip": 5.4,
+            "holding_ex_all": 5.7
+        },
+        {
+            "isin": "INE192R01011",
+            "symbol": "DMART",
+            "security": "AVENUE SUPERMARTS LTD",
+            "market_cap": "Large Cap",
+            "sector": "FMCG",
+            "holding": 4.9,
+            "holding_ex_sip": 4.9,
+            "holding_ex_all": 5.1
+        },
+        {
+            "isin": "INE028A01039",
+            "symbol": "BANKBARODA",
+            "security": "BANK OF BARODA",
+            "market_cap": "Large Cap",
+            "sector": "Financial Services",
+            "holding": 5.3,
+            "holding_ex_sip": 5.3,
+            "holding_ex_all": 5.5
+        },
+        {
+            "isin": "INE0MLS01022",
+            "symbol": "EPACKPEB",
+            "security": "EPACK PREFAB TECHNOLOGIES LTD",
+            "market_cap": "Small Cap",
+            "sector": "Infrastructure",
+            "holding": 3.3,
+            "holding_ex_sip": 3.3,
+            "holding_ex_all": 3.5
+        },
+        {
+            "isin": "INE176B01034",
+            "symbol": "HAVELLS",
+            "security": "HAVELLS INDIA LTD",
+            "market_cap": "Large Cap",
+            "sector": "Capital Goods",
+            "holding": 4.5,
+            "holding_ex_sip": 4.5,
+            "holding_ex_all": 4.7
+        },
+        {
+            "isin": "INE090A01021",
+            "symbol": "ICICIBANK",
+            "security": "ICICI BANK LTD",
+            "market_cap": "Large Cap",
+            "sector": "Financial Services",
+            "holding": 5.3,
+            "holding_ex_sip": 5.3,
+            "holding_ex_all": 5.5
+        },
+        {
+            "isin": "INE530B01024",
+            "symbol": "IIFL",
+            "security": "IIFL FINANCE LTD",
+            "market_cap": "Small Cap",
+            "sector": "Financial Services",
+            "holding": 2.5,
+            "holding_ex_sip": 2.5,
+            "holding_ex_all": 2.6
+        },
+        {
+            "isin": "INE585B01010",
+            "symbol": "MARUTI",
+            "security": "MARUTI SUZUKI INDIA LTD",
+            "market_cap": "Large Cap",
+            "sector": "Auto & Auto Ancillary",
+            "holding": 2.8,
+            "holding_ex_sip": 2.8,
+            "holding_ex_all": 3.0
+        },
+        {
+            "isin": "INE995S01015",
+            "symbol": "NIVABUPA",
+            "security": "NIVA BUPA HEALTH INSURANCE COMPANY LTD",
+            "market_cap": "Mid Cap",
+            "sector": "Financial Services",
+            "holding": 5.3,
+            "holding_ex_sip": 5.3,
+            "holding_ex_all": 5.6
+        },
+        {
+            "isin": "INE202B01038",
+            "symbol": "PIRAMALFIN",
+            "security": "PIRAMAL FINANCE LTD",
+            "market_cap": "Mid Cap",
+            "sector": "Financial Services",
+            "holding": 6.0,
+            "holding_ex_sip": 6.0,
+            "holding_ex_all": 6.3
+        },
+        {
+            "isin": "INE0DK501011",
+            "symbol": "PPLPHARMA",
+            "security": "PIRAMAL PHARMA LTD",
+            "market_cap": "Small Cap",
+            "sector": "Healthcare",
+            "holding": 4.4,
+            "holding_ex_sip": 4.4,
+            "holding_ex_all": 4.6
+        },
+        {
+            "isin": "INE002A01018",
+            "symbol": "RELIANCE",
+            "security": "RELIANCE INDUSTRIES LTD",
+            "market_cap": "Large Cap",
+            "sector": "Oil & Gas",
+            "holding": 6.8,
+            "holding_ex_sip": 6.8,
+            "holding_ex_all": 7.1
+        },
+        {
+            "isin": "INE08U801020",
+            "symbol": "SAMHI",
+            "security": "SAMHI HOTELS LTD",
+            "market_cap": "Large Cap",
+            "sector": "Consumer Services",
+            "holding": 5.1,
+            "holding_ex_sip": 5.1,
+            "holding_ex_all": 5.4
+        },
+        {
+            "isin": "INE073K01018",
+            "symbol": "SONACOMS",
+            "security": "SONA BLW PRECISION FORGINGS LTD",
+            "market_cap": "Mid Cap",
+            "sector": "Auto & Auto Ancillary",
+            "holding": 3.1,
+            "holding_ex_sip": 3.1,
+            "holding_ex_all": 3.3
+        },
+        {
+            "isin": "INE062A01020",
+            "symbol": "SBIN",
+            "security": "STATE BANK OF INDIA",
+            "market_cap": "Large Cap",
+            "sector": "Financial Services",
+            "holding": 6.2,
+            "holding_ex_sip": 6.2,
+            "holding_ex_all": 6.5
+        },
+        {
+            "isin": "INE205A01025",
+            "symbol": "VEDL",
+            "security": "VEDANTA LTD",
+            "market_cap": "Large Cap",
+            "sector": "Oil & Gas",
+            "holding": 5.8,
+            "holding_ex_sip": 5.8,
+            "holding_ex_all": 6.1
+        },
+        {
+            "isin": "INE377N01017",
+            "symbol": "WAAREEENER",
+            "security": "WAAREE ENERGIES LTD",
+            "market_cap": "Mid Cap",
+            "sector": "Energy",
+            "holding": 6.1,
+            "holding_ex_sip": 6.1,
+            "holding_ex_all": 6.4
+        }
+    ],
+    "form2_fundamentals": [
+        {
+            "market_cap": 130574.0752,
+            "pe": 31.79467478,
+            "dividend": 0.002385
+        },
+        {
+            "market_cap": 6629.955729,
+            "pe": 0.0,
+            "dividend": 0.0
+        },
+        {
+            "market_cap": 40411.70077,
+            "pe": 66.39756369,
+            "dividend": 0.000852
+        },
+        {
+            "market_cap": 245729.8211,
+            "pe": 97.99688094,
+            "dividend": 0.000524
+        },
+        {
+            "market_cap": 147564.8198,
+            "pe": 5.701490525,
+            "dividend": 0.009622
+        },
+        {
+            "market_cap": 2011.55124,
+            "pe": 25.6,
+            "dividend": 0.001351
+        },
+        {
+            "market_cap": 82663.04292,
+            "pe": 65.04845687,
+            "dividend": 0.000725
+        },
+        {
+            "market_cap": 994061.957,
+            "pe": 18.81905017,
+            "dividend": 0.002947
+        },
+        {
+            "market_cap": 21641.97534,
+            "pe": 36.67611822,
+            "dividend": 0.000719
+        },
+        {
+            "market_cap": 464674.4283,
+            "pe": 24.98133682,
+            "dividend": 0.001185
+        },
+        {
+            "market_cap": 14533.75836,
+            "pe": 0.0,
+            "dividend": 0.0
+        },
+        {
+            "market_cap": 38989.69779,
+            "pe": 117.0,
+            "dividend": 0.000534
+        },
+        {
+            "market_cap": 21427.47986,
+            "pe": 326.2607179,
+            "dividend": 0.00014
+        },
+        {
+            "market_cap": 1945766.578,
+            "pe": 24.77214484,
+            "dividend": 0.002872
+        },
+        {
+            "market_cap": 3758.292556,
+            "pe": 36.4026804,
+            "dividend": 0.001477
+        },
+        {
+            "market_cap": 32957.88517,
+            "pe": 47.63086596,
+            "dividend": 0.000689
+        },
+        {
+            "market_cap": 982368.4766,
+            "pe": 8.878435849,
+            "dividend": 0.007334
+        },
+        {
+            "market_cap": 264185.8171,
+            "pe": 12.10721972,
+            "dividend": 0.005014
+        },
+        {
+            "market_cap": 89227.64694,
+            "pe": 37.01094113,
+            "dividend": 0.001727
+        }
+    ],
+    "form3_market_cap": [
+        {
+            "label": "Large Cap",
+            "value": 54.0
+        },
+        {
+            "label": "Small Cap",
+            "value": 15.6
+        },
+        {
+            "label": "Mid Cap",
+            "value": 25.9
+        }
+    ],
+    "form3_sector": [
+        {
+            "label": "Auto & Auto Ancillary",
+            "value": 6.0
+        },
+        {
+            "label": "Capital Goods",
+            "value": 9.9
+        },
+        {
+            "label": "Cash",
+            "value": 4.2
+        },
+        {
+            "label": "Construction Materials",
+            "value": 7.3
+        },
+        {
+            "label": "Consumer Services",
+            "value": 10.6
+        },
+        {
+            "label": "Energy",
+            "value": 6.1
+        },
+        {
+            "label": "Financial Services",
+            "value": 30.6
+        },
+        {
+            "label": "FMCG",
+            "value": 4.9
+        },
+        {
+            "label": "Healthcare",
+            "value": 4.4
+        },
+        {
+            "label": "Infrastructure",
+            "value": 3.3
+        },
+        {
+            "label": "Oil & Gas",
+            "value": 12.6
+        }
+    ],
+    "form4_top5": [
+        {
+            "name": "AMBUJA CEMENTS LTD",
+            "value": 7.3
+        },
+        {
+            "name": "RELIANCE INDUSTRIES LTD",
+            "value": 6.8
+        },
+        {
+            "name": "STATE BANK OF INDIA",
+            "value": 6.2
+        },
+        {
+            "name": "WAAREE ENERGIES LTD",
+            "value": 6.1
+        },
+        {
+            "name": "PIRAMAL FINANCE LTD",
+            "value": 6.0
+        }
+    ],
+    "form4_parameters": [
+        {
+            "metric": "Price to Earnings",
+            "portfolio": "49.53",
+            "benchmark": "0"
+        },
+        {
+            "metric": "Dividend Yield (%)",
+            "portfolio": "0.00",
+            "benchmark": "0"
+        },
+        {
+            "metric": "Beta",
+            "portfolio": "0",
+            "benchmark": "0"
+        },
+        {
+            "metric": "Sharpe",
+            "portfolio": "0",
+            "benchmark": "0"
+        },
+        {
+            "metric": "Wt. Mcap (INR Cr.)",
+            "portfolio": "336343.22",
+            "benchmark": "0"
+        }
+    ],
+    "form4_rolling_5y": [
+        {
+            "metric": "Mean",
+            "portfolio": "24.00%",
+            "benchmark": "13.90%\r"
+        },
+        {
+            "metric": "Median",
+            "portfolio": "24.10%",
+            "benchmark": "13.70%\r"
+        }
+    ],
+    "form4_rolling_3y": [
+        {
+            "metric": "Mean",
+            "portfolio": "23.20%",
+            "benchmark": "13.30%\r"
+        },
+        {
+            "metric": "Median",
+            "portfolio": "26.10%",
+            "benchmark": "13.10%\r"
+        }
+    ],
+    "form4_twrr": [
+        {
+            "type_label": "Ace Blue-chip",
+            "fy26_td": "0",
+            "m1": "-2.7%",
+            "m3": "-1.5%",
+            "m6": "2.6%",
+            "yr1": "10.8%",
+            "yr3": "20.8%",
+            "yr5": "19.8%",
+            "since_inc": "13.0%\r"
+        },
+        {
+            "type_label": "Nifty Multi Asset",
+            "fy26_td": "0",
+            "m1": "-3.3%",
+            "m3": "-2.6%",
+            "m6": "1.0%",
+            "yr1": "7.7%",
+            "yr3": "16.4%",
+            "yr5": "16.4%",
+            "since_inc": "12.9%\r"
+        },
+        {
+            "type_label": "Alpha",
+            "fy26_td": "0",
+            "m1": "0.6%",
+            "m3": "1.1%",
+            "m6": "1.6%",
+            "yr1": "3.0%",
+            "yr3": "4.4%",
+            "yr5": "3.3%",
+            "since_inc": "0.2%\r"
+        }
+    ],
+    "form5_timeseries": [
+        {
+            "date": "Dec-17",
+            "portfolio": " 1,000.00 ",
+            "benchmark": " 18,665.66 \r"
+        },
+        {
+            "date": "Jan-18",
+            "portfolio": " 995.35 ",
+            "benchmark": " 18,665.66 \r"
+        },
+        {
+            "date": "Feb-18",
+            "portfolio": " 995.87 ",
+            "benchmark": " 18,665.66 \r"
+        },
+        {
+            "date": "Mar-18",
+            "portfolio": " 963.51 ",
+            "benchmark": " 18,665.66 \r"
+        },
+        {
+            "date": "Apr-18",
+            "portfolio": " 1,044.26 ",
+            "benchmark": " 18,665.66 \r"
+        },
+        {
+            "date": "May-18",
+            "portfolio": " 1,009.34 ",
+            "benchmark": " 18,665.66 \r"
+        },
+        {
+            "date": "Jun-18",
+            "portfolio": " 969.39 ",
+            "benchmark": " 18,665.66 \r"
+        },
+        {
+            "date": "Jul-18",
+            "portfolio": " 1,024.84 ",
+            "benchmark": " 18,665.66 \r"
+        },
+        {
+            "date": "Aug-18",
+            "portfolio": " 1,070.26 ",
+            "benchmark": " 18,665.66 \r"
+        },
+        {
+            "date": "Sep-18",
+            "portfolio": " 986.30 ",
+            "benchmark": " 17,027.94 \r"
+        },
+        {
+            "date": "Oct-18",
+            "portfolio": " 951.16 ",
+            "benchmark": " 16,376.85 \r"
+        },
+        {
+            "date": "Nov-18",
+            "portfolio": " 939.98 ",
+            "benchmark": " 17,039.32 \r"
+        },
+        {
+            "date": "Dec-18",
+            "portfolio": " 962.41 ",
+            "benchmark": " 17,178.06 \r"
+        },
+        {
+            "date": "Jan-19",
+            "portfolio": " 920.65 ",
+            "benchmark": " 16,878.86 \r"
+        },
+        {
+            "date": "Feb-19",
+            "portfolio": " 926.30 ",
+            "benchmark": " 16,795.10 \r"
+        },
+        {
+            "date": "Mar-19",
+            "portfolio": " 980.49 ",
+            "benchmark": " 18,122.52 \r"
+        },
+        {
+            "date": "Apr-19",
+            "portfolio": " 951.42 ",
+            "benchmark": " 18,111.05 \r"
+        },
+        {
+            "date": "May-19",
+            "portfolio": " 962.93 ",
+            "benchmark": " 18,396.43 \r"
+        },
+        {
+            "date": "Jun-19",
+            "portfolio": " 955.28 ",
+            "benchmark": " 18,162.77 \r"
+        },
+        {
+            "date": "Jul-19",
+            "portfolio": " 871.53 ",
+            "benchmark": " 17,060.82 \r"
+        },
+        {
+            "date": "Aug-19",
+            "portfolio": " 893.19 ",
+            "benchmark": " 16,984.46 \r"
+        },
+        {
+            "date": "Sep-19",
+            "portfolio": " 912.37 ",
+            "benchmark": " 17,677.61 \r"
+        },
+        {
+            "date": "Oct-19",
+            "portfolio": " 981.07 ",
+            "benchmark": " 18,380.01 \r"
+        },
+        {
+            "date": "Nov-19",
+            "portfolio": " 975.22 ",
+            "benchmark": " 18,600.40 \r"
+        },
+        {
+            "date": "Dec-19",
+            "portfolio": " 981.55 ",
+            "benchmark": " 18,721.02 \r"
+        },
+        {
+            "date": "Jan-20",
+            "portfolio": " 1,033.04 ",
+            "benchmark": " 18,702.45 \r"
+        },
+        {
+            "date": "Feb-20",
+            "portfolio": " 983.53 ",
+            "benchmark": " 17,502.48 \r"
+        },
+        {
+            "date": "Mar-20",
+            "portfolio": " 779.92 ",
+            "benchmark": " 13,327.70 \r"
+        },
+        {
+            "date": "Apr-20",
+            "portfolio": " 891.97 ",
+            "benchmark": " 15,278.03 \r"
+        },
+        {
+            "date": "May-20",
+            "portfolio": " 890.51 ",
+            "benchmark": " 14,923.33 \r"
+        },
+        {
+            "date": "Jun-20",
+            "portfolio": " 930.52 ",
+            "benchmark": " 16,162.37 \r"
+        },
+        {
+            "date": "Jul-20",
+            "portfolio": " 993.32 ",
+            "benchmark": " 17,299.31 \r"
+        },
+        {
+            "date": "Aug-20",
+            "portfolio": " 1,034.47 ",
+            "benchmark": " 17,985.91 \r"
+        },
+        {
+            "date": "Sep-20",
+            "portfolio": " 1,037.63 ",
+            "benchmark": " 17,946.94 \r"
+        },
+        {
+            "date": "Oct-20",
+            "portfolio": " 1,047.66 ",
+            "benchmark": " 18,414.43 \r"
+        },
+        {
+            "date": "Nov-20",
+            "portfolio": " 1,144.06 ",
+            "benchmark": " 20,582.88 \r"
+        },
+        {
+            "date": "Dec-20",
+            "portfolio": " 1,193.62 ",
+            "benchmark": " 22,167.65 \r"
+        },
+        {
+            "date": "Jan-21",
+            "portfolio": " 1,161.83 ",
+            "benchmark": " 21,780.03 \r"
+        },
+        {
+            "date": "Feb-21",
+            "portfolio": " 1,254.58 ",
+            "benchmark": " 23,507.93 \r"
+        },
+        {
+            "date": "Mar-21",
+            "portfolio": " 1,270.43 ",
+            "benchmark": " 23,806.80 \r"
+        },
+        {
+            "date": "Apr-21",
+            "portfolio": " 1,274.61 ",
+            "benchmark": " 23,919.82 \r"
+        },
+        {
+            "date": "May-21",
+            "portfolio": " 1,410.02 ",
+            "benchmark": " 25,611.58 \r"
+        },
+        {
+            "date": "Jun-21",
+            "portfolio": " 1,452.39 ",
+            "benchmark": " 26,155.76 \r"
+        },
+        {
+            "date": "Jul-21",
+            "portfolio": " 1,524.02 ",
+            "benchmark": " 26,554.51 \r"
+        },
+        {
+            "date": "Aug-21",
+            "portfolio": " 1,597.88 ",
+            "benchmark": " 28,306.72 \r"
+        },
+        {
+            "date": "Sep-21",
+            "portfolio": " 1,648.46 ",
+            "benchmark": " 29,270.57 \r"
+        },
+        {
+            "date": "Oct-21",
+            "portfolio": " 1,639.55 ",
+            "benchmark": " 29,359.68 \r"
+        },
+        {
+            "date": "Nov-21",
+            "portfolio": " 1,641.14 ",
+            "benchmark": " 28,507.17 \r"
+        },
+        {
+            "date": "Dec-21",
+            "portfolio": " 1,643.55 ",
+            "benchmark": " 29,179.68 \r"
+        },
+        {
+            "date": "Jan-22",
+            "portfolio": " 1,648.35 ",
+            "benchmark": " 29,069.01 \r"
+        },
+        {
+            "date": "Feb-22",
+            "portfolio": " 1,540.25 ",
+            "benchmark": " 27,923.28 \r"
+        },
+        {
+            "date": "Mar-22",
+            "portfolio": " 1,533.33 ",
+            "benchmark": " 29,106.07 \r"
+        },
+        {
+            "date": "Apr-22",
+            "portfolio": " 1,626.47 ",
+            "benchmark": " 28,940.52 \r"
+        },
+        {
+            "date": "May-22",
+            "portfolio": " 1,580.84 ",
+            "benchmark": " 27,737.17 \r"
+        },
+        {
+            "date": "Jun-22",
+            "portfolio": " 1,473.57 ",
+            "benchmark": " 26,328.98 \r"
+        },
+        {
+            "date": "Jul-22",
+            "portfolio": " 1,589.26 ",
+            "benchmark": " 28,897.92 \r"
+        },
+        {
+            "date": "Aug-22",
+            "portfolio": " 1,670.93 ",
+            "benchmark": " 30,286.65 \r"
+        },
+        {
+            "date": "Sep-22",
+            "portfolio": " 1,639.89 ",
+            "benchmark": " 29,310.51 \r"
+        },
+        {
+            "date": "Oct-22",
+            "portfolio": " 1,717.73 ",
+            "benchmark": " 30,508.74 \r"
+        },
+        {
+            "date": "Nov-22",
+            "portfolio": " 1,852.08 ",
+            "benchmark": " 31,565.04 \r"
+        },
+        {
+            "date": "Dec-22",
+            "portfolio": " 1,807.80 ",
+            "benchmark": " 30,570.14 \r"
+        },
+        {
+            "date": "Jan-23",
+            "portfolio": " 1,776.71 ",
+            "benchmark": " 29,550.31 \r"
+        },
+        {
+            "date": "Feb-23",
+            "portfolio": " 1,698.97 ",
+            "benchmark": " 28,738.22 \r"
+        },
+        {
+            "date": "Mar-23",
+            "portfolio": " 1,650.54 ",
+            "benchmark": " 28,840.63 \r"
+        },
+        {
+            "date": "Apr-23",
+            "portfolio": " 1,812.97 ",
+            "benchmark": " 30,163.30 \r"
+        },
+        {
+            "date": "May-23",
+            "portfolio": " 1,880.13 ",
+            "benchmark": " 31,302.01 \r"
+        },
+        {
+            "date": "Jun-23",
+            "portfolio": " 2,013.08 ",
+            "benchmark": " 32,641.79 \r"
+        },
+        {
+            "date": "Jul-23",
+            "portfolio": " 2,264.90 ",
+            "benchmark": " 33,930.40 \r"
+        },
+        {
+            "date": "Aug-23",
+            "portfolio": " 2,423.06 ",
+            "benchmark": " 33,722.38 \r"
+        },
+        {
+            "date": "Sep-23",
+            "portfolio": " 2,620.01 ",
+            "benchmark": " 34,432.78 \r"
+        },
+        {
+            "date": "Oct-23",
+            "portfolio": " 2,315.36 ",
+            "benchmark": " 33,447.78 \r"
+        },
+        {
+            "date": "Nov-23",
+            "portfolio": " 2,665.58 ",
+            "benchmark": " 35,808.42 \r"
+        },
+        {
+            "date": "Dec-23",
+            "portfolio": " 2,966.98 ",
+            "benchmark": " 38,685.41 \r"
+        },
+        {
+            "date": "Jan-24",
+            "portfolio": " 3,408.46 ",
+            "benchmark": " 39,427.28 \r"
+        },
+        {
+            "date": "Feb-24",
+            "portfolio": " 3,324.55 ",
+            "benchmark": " 40,081.34 \r"
+        },
+        {
+            "date": "Mar-24",
+            "portfolio": " 3,296.18 ",
+            "benchmark": " 40,424.15 \r"
+        },
+        {
+            "date": "Apr-24",
+            "portfolio": " 3,577.55 ",
+            "benchmark": " 41,813.89 \r"
+        },
+        {
+            "date": "May-24",
+            "portfolio": " 3,798.59 ",
+            "benchmark": " 42,163.02 \r"
+        },
+        {
+            "date": "Jun-24",
+            "portfolio": " 3,925.95 ",
+            "benchmark": " 45,136.92 \r"
+        },
+        {
+            "date": "Jul-24",
+            "portfolio": " 4,247.66 ",
+            "benchmark": " 47,142.93 \r"
+        },
+        {
+            "date": "Aug-24",
+            "portfolio": " 4,129.44 ",
+            "benchmark": " 47,595.05 \r"
+        },
+        {
+            "date": "Sep-24",
+            "portfolio": " 4,103.21 ",
+            "benchmark": " 48,588.66 \r"
+        },
+        {
+            "date": "Oct-24",
+            "portfolio": " 3,856.63 ",
+            "benchmark": " 45,456.38 \r"
+        },
+        {
+            "date": "Nov-24",
+            "portfolio": " 3,869.85 ",
+            "benchmark": " 45,481.60 \r"
+        },
+        {
+            "date": "Dec-24",
+            "portfolio": " 3,722.73 ",
+            "benchmark": " 44,801.51 \r"
+        },
+        {
+            "date": "Jan-25",
+            "portfolio": " 3,498.65 ",
+            "benchmark": " 43,263.66 \r"
+        },
+        {
+            "date": "Feb-25",
+            "portfolio": " 3,105.88 ",
+            "benchmark": " 39,915.29 \r"
+        },
+        {
+            "date": "Mar-25",
+            "portfolio": " 3,331.99 ",
+            "benchmark": " 42,835.21 \r"
+        },
+        {
+            "date": "Apr-25",
+            "portfolio": " 3,433.20 ",
+            "benchmark": " 44,195.97 \r"
+        },
+        {
+            "date": "May-25",
+            "portfolio": " 3,760.71 ",
+            "benchmark": " 45,761.73 \r"
+        },
+        {
+            "date": "Jun-25",
+            "portfolio": " 3,887.40 ",
+            "benchmark": " 47,447.45 \r"
+        },
+        {
+            "date": "Jul-25",
+            "portfolio": " 3,848.02 ",
+            "benchmark": " 46,160.08 \r"
+        },
+        {
+            "date": "Aug-25",
+            "portfolio": " 3,641.74 ",
+            "benchmark": " 45,353.54 \r"
+        },
+        {
+            "date": "Sep-25",
+            "portfolio": " 3,672.86 ",
+            "benchmark": " 45,914.58 \r"
+        },
+        {
+            "date": "Oct-25",
+            "portfolio": " 3,872.39 ",
+            "benchmark": " 47,876.90 \r"
+        },
+        {
+            "date": "Nov-25",
+            "portfolio": " 3,902.10 ",
+            "benchmark": " 48,334.99 \r"
+        },
+        {
+            "date": "Dec-25",
+            "portfolio": " 3,732.32 ",
+            "benchmark": " 48,220.75 \r"
+        },
+        {
+            "date": "Jan-25",
+            "portfolio": " 3,554.80 ",
+            "benchmark": " 46,610.61 \r"
+        }
+    ]
+}
